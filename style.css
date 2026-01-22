@@ -1,0 +1,57 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.meme-build{
+    margin-top: 50px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin-inline: auto;
+    background-color: white;
+    padding: 20px;
+    box-shadow: rgba(10, 5, 5, 0.8) 10px 10px 20px;
+    border: 3px solid black;
+    border-style: inset;
+}
+
+img{
+    width: 100%;
+}
+
+.author,p{
+    font-size: 20px;
+    margin-bottom: 0;
+}
+.meme-title{
+    font-size: 25px;
+}
+
+button{
+    border: none;
+    font: inherit;
+    padding: 10px 20px;
+    background-color: rgb(51, 240, 240);
+    color: white;
+    font-family: sans-serif;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:active{
+    background-color: rgb(3, 211, 211);
+}
+
+button:active{
+    color: black;
+}
+#count{
+    color: brown;
+    text-shadow: 1px 0.1px 0.1px red;
+}
